@@ -34,11 +34,32 @@ export const site = {
     href: "/resume.pdf",
     available: false,
   },
-  /** Portrait photo for the About section. */
-  portrait: {
-    src: "/images/portrait.webp",
-    alt: "Prakhar Ghirnikar in a dark suit, white shirt and clear glasses, standing in a bright atrium",
-  },
+  /**
+   * Cut-out "sticker" photos for the About section (transparent background,
+   * white outline); clicking the frame swaps to the next pose.
+   */
+  photos: [
+    {
+      src: "/images/about/graduation-walkway-cutout.webp",
+      alt: "Cut-out of Prakhar in a white shirt, tie and gold stole, holding his Arizona State University diploma",
+      caption: "Diploma in hand",
+    },
+    {
+      src: "/images/about/graduation-stadium-cutout.webp",
+      alt: "Cut-out of Prakhar in a maroon graduation gown and gold stole, holding his diploma",
+      caption: "Commencement night",
+    },
+    {
+      src: "/images/about/canyon-overlook-cutout.webp",
+      alt: "Cut-out of Prakhar in sunglasses, a rust t-shirt and white shorts",
+      caption: "Canyon overlook",
+    },
+    {
+      src: "/images/about/canyon-river-cutout.webp",
+      alt: "Cut-out of Prakhar in a cap, sunglasses, olive jacket and dark joggers",
+      caption: "By the river",
+    },
+  ],
   /** Illustrated avatar, used in the navbar badge. */
   avatar: {
     src: "/images/avatar-256.png",

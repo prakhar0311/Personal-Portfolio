@@ -25,7 +25,7 @@ const focus = [
  */
 export function About() {
   return (
-    <section id="about" className="relative py-28 md:py-40">
+    <section id="about" className="relative overflow-x-clip py-28 md:py-40">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading index="01" eyebrow="About" title="Turning ideas into" accent="working software" after="." />
 
