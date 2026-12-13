@@ -28,7 +28,6 @@ const stickers: { Icon: LucideIcon; className: string; rotate: number; tone: str
 export function Portrait() {
   const [first, last] = site.name.split(" ");
   const [active, setActive] = useState(0);
-  const current = photos[active];
 
   return (
     <figure className="relative h-[32rem] sm:h-[38rem] lg:h-full">
@@ -126,15 +125,6 @@ export function Portrait() {
                 />
               ))}
             </span>
-          </span>
-
-          {/* Caption sticker, bottom left */}
-          <span
-            className="absolute bottom-5 left-5 z-30 rounded-xl border-[3px] border-white bg-[#111827] px-3 py-1.5 text-xs font-medium text-white shadow-[0_8px_20px_-6px_rgba(0,0,0,0.5)]"
-            style={{ rotate: "-4deg" }}
-            aria-live="polite"
-          >
-            {current.caption}
           </span>
 
           {/* Hint, bottom right */}

@@ -43,7 +43,7 @@ export function About() {
               </p>
               <div className="space-y-4">
                 {background.map((para, i) => (
-                  <p key={i} className={i === 0 ? "text-fg" : undefined}>
+                  <p key={i}>
                     {para}
                   </p>
                 ))}

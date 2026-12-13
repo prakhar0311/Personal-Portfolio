@@ -42,22 +42,14 @@ export const site = {
     {
       src: "/images/about/graduation-walkway-cutout.webp",
       alt: "Cut-out of Prakhar in a white shirt, tie and gold stole, holding his Arizona State University diploma",
-      caption: "Diploma in hand",
-    },
-    {
-      src: "/images/about/graduation-stadium-cutout.webp",
-      alt: "Cut-out of Prakhar in a maroon graduation gown and gold stole, holding his diploma",
-      caption: "Commencement night",
     },
     {
       src: "/images/about/canyon-overlook-cutout.webp",
       alt: "Cut-out of Prakhar in sunglasses, a rust t-shirt and white shorts",
-      caption: "Canyon overlook",
     },
     {
       src: "/images/about/canyon-river-cutout.webp",
       alt: "Cut-out of Prakhar in a cap, sunglasses, olive jacket and dark joggers",
-      caption: "By the river",
     },
   ],
   /** Illustrated avatar, used in the navbar badge. */
